@@ -1,0 +1,49 @@
+{
+  "run": {
+    "started_at": "2026-12-29T05:58:07.878512+00:00",
+    "finished_at": "2026-12-29T06:14:23.133221+00:00",
+    "elapsed_seconds": 975.25,
+    "cdp_endpoint_safe": "wss://xxxxxxxxxxxxxxxxxxxxxxxxx.com/",
+    "proxy_id": "xxxxxxxxxxxxxxxxxxx",
+    "urls_file": "urls.txt",
+    "resource_mode": "full",
+    "timeout_ms": 60000,
+    "idle_timeout_ms": 8000,
+    "delay_seconds": 2.0,
+    "session_max_pages": 10,
+    "session_max_seconds": 300.0,
+    "cdp_connections": 11,
+    "save_content": false
+  },
+  "totals": {
+    "requested_pages": 100,
+    "successful_pages": 98,
+    "failed_pages": 2,
+    "http_requests": 1059,
+    "total_upload_bytes": 685283,
+    "total_download_bytes": 44518985,
+    "total_bytes": 45204268,
+    "total_upload_gb": 0.000685283,
+    "total_download_gb": 0.044518985,
+    "total_gb": 0.045204268,
+    "total_elapsed_seconds": 975.25,
+    "total_navigation_seconds": 156.263,
+    "total_page_seconds": 752.845,
+    "total_request_duration_seconds": 825.503682,
+    "average_page_seconds": 7.52845,
+    "average_request_seconds": 0.779512
+  },
+  "kasaro": {
+    "price_usd_per_gb": 0.3,
+    "bytes_per_gb": 1000000000,
+    "cost_scope": "Variable proxy bandwidth only; excludes minimum top-up, credits, taxes, and Lightpanda/infrastructure charges.",
+    "estimated_upload_bytes": 685283,
+    "estimated_download_bytes": 44518985,
+    "estimated_total_bytes": 45204268,
+    "estimated_cost_usd": 0.0135612804,
+    "estimated_cost_per_successful_page_usd": 0.00013838041224489795,
+    "estimated_cost_per_1000_successful_pages_usd": 0.13838041224489794,
+    "measurement_note": "Estimates use CDP-observed application traffic. Kasaro counts upstream encrypted TLS traffic and forwarded headers; use its console for actual billing.",
+    "actual": null
+  }
+}
